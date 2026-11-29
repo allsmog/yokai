@@ -1,5 +1,7 @@
 # Yokai (妖怪) — Supply Chain Deception Platform
 
+[![License MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 > Supply chain tripwires. Catch dependency attacks before they land.
 
 Yokai deploys deception infrastructure at the package registry layer — fake registries, canary packages, and dependency traps that detect attackers probing your software supply chain in real time.
